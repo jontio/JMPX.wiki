@@ -18,7 +18,7 @@
 ```
 
 Download JMPX source code ( the most recent is https://github.com/jontio/JMPX/zipball/master ) and extract.
-At the command line navigate to the extracted directory.
+At the command line navigate to the extracted directory. In this directory you should see two directories "libJMPX" and "JMPX", both of which are Qt projects that need compiling. The following will compiling the two projects and will add a symbolic link from the GUI project directory ( "JMPX" directory ) to the library created by the other project ( "libJMPX" directory).
 
 *Compiling*
 ```shell
