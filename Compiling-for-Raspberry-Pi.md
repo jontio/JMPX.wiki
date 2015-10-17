@@ -1,5 +1,7 @@
 #How to compile JMPX for Raspberry Pi
 
+Note: This shows how to compile for the Pi so JMPX can be run but I have not managed to get it working with my Xonar U7 soundcard yet. 
+
 *Setup*
 * Hardware: Raspberry Pi B+
 * OS: Raspbian Jessie, version September 2015
