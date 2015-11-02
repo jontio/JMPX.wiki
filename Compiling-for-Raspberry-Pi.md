@@ -1,6 +1,6 @@
 #How to compile JMPX for Raspberry Pi
 
-Note: This shows how to compile for the Pi so JMPX can be run but I have not managed to get it working with my Xonar U7 soundcard yet. 
+Note: This shows how to compile for the Pi so JMPX can be run. It has reportedly been successfully run on a Raspberry Pi2 with an HifiBerry DAC+ using JACK and VLC with modification to the source code to select VLC as the input sound device and the system out JACK port as the output sound device.
 
 *Setup*
 * Hardware: Raspberry Pi B+
