@@ -44,9 +44,9 @@ Now reboot the Pi and you should be ready to go.
 
 First type `qjackctl` in a command window to start the JACK GUI. Pressing the setup button will allow you to configure JACK. Change the setting to match the follow image.
 
-![qjackctl settings](https://cloud.githubusercontent.com/assets/13667843/25776263/d746de66-330d-11e7-99be-319c5cec1043.png)
+![qjackctl settings for pi3 better settings](https://cloud.githubusercontent.com/assets/13667843/25779753/b2ba6978-3371-11e7-9304-5d0259483db5.png)
 
-You might want to try increasing frames/period to 8192 by using the CLI interface to jack but for some reason this can't be done in the GUI. 
+You might want to try increasing frames/period to 8192 by using the CLI interface to jack but for some reason this can't be done in the GUI. For me running in realtime mode totally stopped any xruns in JACK (an xrun is a dropped sound card frame I believe). 
 
 After exiting the settings window click start to start JACK. Fingers crossed it starts successfully.
 
